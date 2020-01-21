@@ -1,1 +1,15 @@
 
+#   Problem Definition 
+ ### Need statement:Clay/Dough ball making machine -AK
+|No|Questions |Answer|Objective/Function/Constrains|
+|---|--------|---------|-----|
+| 1| Should the machine be automatic or manual?|The Machine should be semiautomatic|Objective |
+| 2|What should be the size of the machine ?|As compact as possible|Objective |
+|3|How many dough ball to be made simultaneously ? |2 to 3 ball per set |constraint|
+|4|What may the diameter of each dough ball ?|2.5 cm |constraint |
+|5|Machine should be fixed or portable ? |The Machine should be portable|Objective|
+|6|How much machine should cost ?|Within Rs 5000|Constraint|
+|7|What other features are expected ?|It should be safe and hygienic|Objective|
+|8|What other functions it should perform?|*  It should have a container to store the dough provided manually * It should make the chunks of the dough |function|
+|9|within how  many days it should be ready ? |within 3 months |constraint|
+
