@@ -13,3 +13,32 @@
 |8|What other functions it should perform?|*  It should have a container to store the dough provided manually * It should make the chunks of the dough |function|
 |9|within how  many days it should be ready ? |within 3 months |constraint|
 
+# BASIC SURVEY AND REQUIREMENTS
+|SRNO|Observation from survey|Requirements|
+|---|----|----|
+|1|Weight of the machine|It should be easy to carry and portable|
+|2|Cost|Machine should be built with a budget of Rs.5000|
+|3|Number of dough balls per set|2-3 dough balls per set|
+|4|Materials to be used|Materials used to build must be non-toxic and light weight|
+
+# IDENTIFYING THE CLIENT'S OBJECTIVES
+|SRNO|Objectives|
+|---|----|
+|1|Machine should be semi-automatic|
+|2|Machine should be portable|
+|3|Machine should be hygienic and user friendly|
+|4|Machine should be as compact as possible|
+
+# IDENTIFYING CONSTRAINTS
+|SRNO|Constraints|
+|1|The machine should make 2-3 dough balls per set|
+|2|The size of dough ball should be of diameter 2.5cm|
+|3|The budget should be around Rs.5000|
+|4|The machine should be ready in 3 months|
+
+# ESTABLISH FUNCTIONS
+|SRNO|Functions|
+|-----|--------|
+|1|It should have a container to store the dough provided manually| 
+|2|It should make the chunks of the dough |
+|3|It should make dough balls of required size|
