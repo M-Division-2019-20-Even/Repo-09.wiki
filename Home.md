@@ -48,3 +48,5 @@
 The dough ball making machine should be semi automatic. The machine should be safe and hygienic. It should be as compact as possible and portable.The machine should make 2-3 dough balls simultaneously.The dough balls should have a diameter of of about 2.5 cm .The machine should be ready in about 3 mounts and budget is Rs.5000. The machine should have a container to store the dough that is manually provide. It should then make chunks of the dough balls and collect it in a container.
 
 
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/functional.png)
+
