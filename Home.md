@@ -54,5 +54,5 @@ The dough ball making machine should be semi automatic. The machine should be sa
 
 # MORPHOLOGICAL CHART
 
-https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/morph%20chart.png
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/morph%20chart.png)
 
