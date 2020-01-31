@@ -1,39 +1,40 @@
 
 #   PROBLEM  DEFINITION 
  ### Need statement:Clay/Dough ball making machine -AK
-|No|Questions |Answer|Objective/Function/Constrains|
+|SR.NO|Questions |Answer|Objective/Function/Constrains|
 |---|--------|---------|-----|
 | 1| Should the machine be automatic or manual?|The Machine should be semiautomatic|Objective |
 | 2|What should be the size of the machine ?|As compact as possible|Objective |
-|3|How many dough ball to be made simultaneously ? |2 to 3 ball per set |constraint|
-|4|What may the diameter of each dough ball ?|2.5 cm |constraint |
+|3|How many laddues to be made simultaneously ? |1 to 2 laddues per set |constraint|
+|4|What may the diameter of each laddu ?|2.5 cm |constraint |
 |5|Machine should be fixed or portable ? |The Machine should be portable|Objective|
 |6|How much machine should cost ?|Within Rs 5000|Constraint|
 |7|What other features are expected ?|It should be safe and hygienic|Objective|
-|8|What other functions it should perform?|*  It should have a container to store the dough provided manually * It should make the chunks of the dough |function|
+|8|What other functions it should perform?|*  It should have a container to store the laddu dough provided manually * It should make the chunks of the dough |function|
 |9|within how  many days it should be ready ? |within 3 months |constraint|
 
 # BASIC SURVEY AND REQUIREMENTS
-|SRNO|Observation from survey|Requirements|
+|SR.NO|Observation from survey|Requirements|
 |---|----|----|
 |1|Weight of the machine|It should be easy to carry and portable|
 |2|Cost|Machine should be built with a budget of Rs.5000|
-|3|Number of dough balls per set|2-3 dough balls per set|
+|3|Number of laddues per set|1-2 laddues per set|
 |4|Materials to be used|Materials used to build must be non-toxic and light weight|
 
 # IDENTIFYING THE CLIENT'S OBJECTIVES
-|SRNO|Objectives|
+|SR.NO|Objectives|
 |---|----|
 |1|Machine should be semi-automatic|
 |2|Machine should be portable|
-|3|Machine should be hygienic and user friendly|
-|4|Machine should be as compact as possible|
+|3|Machine should be hygienic |
+|4|Machine should be user friendly|
+|5|Machine should be as compact as possible|
 
 # IDENTIFYING CONSTRAINTS
-|SRNO|Constraints|
+|SR.NO|Constraints|
 |----|------------|
-|1|The machine should make 2-3 dough balls per set|
-|2|The size of dough ball should be of diameter 2.5cm|
+|1|The machine should make 1-2 laddues per set|
+|2|The size of each laddu  should be of diameter 2.5cm|
 |3|The budget should be around Rs.5000|
 |4|The machine should be ready in 3 months|
 
