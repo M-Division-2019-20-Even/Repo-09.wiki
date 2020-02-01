@@ -77,3 +77,64 @@ During festivals, there is rise in the demand of sweet products and many times d
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/morph%20chart.png)
 
+### DESIGNS
+
+### WEIGHTAGE FOR THE OBJECTIVES
+
+|SR.NO|Objectives|Weightage|
+|---|----|---|
+|1|Machine should be semi-automatic|         |
+|2|Machine should be portable|   |
+|3|Machine should be hygienic |  |
+|4|Machine should be user friendly|  |
+|5|Machine should be as compact as possible|  |
+
+### PUGH CHART
+
+|SR.NO|Objectives|Weightage|Desgin 1|Design 2|Desing 3|Design 4|
+|---|----|---|---|---|---|---|
+|1|Machine should be semi-automatic| |||||
+|2|Machine should be portable|   |||||
+|3|Machine should be hygienic |  |||||
+|4|Machine should be user friendly|  |||||
+|5|Machine should be as compact as possible|  |||||
+|| + score||||||
+|| - score||||||
+|| Total||||||
+ 
+### JUSTIFICATION
+
+|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
+|---|----|---|----|
+|1|Machine should be semi-automatic|  ||
+||Machine should be portable|   ||
+||Machine should be hygienic |  ||
+||Machine should be user friendly||  |
+||Machine should be as compact as possible| | |
+
+|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
+|---|----|---|----|
+|2|Machine should be semi-automatic|  ||
+||Machine should be portable|   ||
+||Machine should be hygienic |  ||
+||Machine should be user friendly||  |
+||Machine should be as compact as possible| | |
+
+|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
+|---|----|---|----|
+|3|Machine should be semi-automatic|  ||
+||Machine should be portable|   ||
+||Machine should be hygienic |  ||
+||Machine should be user friendly||  |
+||Machine should be as compact as possible| | |
+
+|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
+|---|----|---|----|
+|4|Machine should be semi-automatic|  ||
+||Machine should be portable|   ||
+||Machine should be hygienic |  ||
+||Machine should be user friendly||  |
+||Machine should be as compact as possible| | |
+
+### SELECTION OF DESIGN
+According to the PUGH chat, design   scores the highest and is the best of the 4 designs. Therefore deign   is selected. 
