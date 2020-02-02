@@ -62,6 +62,7 @@ During festivals, there is rise in the demand of sweet products and many times d
 
 ### REFERENCES
 
+https://www.youtube.com/watch?v=9ObU7MdmMqg
 
 
 # FUNCTIONAL TREE
@@ -83,11 +84,11 @@ During festivals, there is rise in the demand of sweet products and many times d
 
 |SR.NO|Objectives|Weightage|
 |---|----|---|
-|1|Machine should be semi-automatic|         |
-|2|Machine should be portable|   |
-|3|Machine should be hygienic |  |
-|4|Machine should be user friendly|  |
-|5|Machine should be as compact as possible|  |
+|1|Machine should be semi-automatic|  6 |
+|2|Machine should be portable|  3 |
+|3|Machine should be hygienic | 8 |
+|4|Machine should be user friendly| 7 |
+|5|Machine should be as compact as possible| 4 |
 
 ### PUGH CHART
 
