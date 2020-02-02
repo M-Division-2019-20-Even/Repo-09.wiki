@@ -63,7 +63,8 @@ During festivals, there is rise in the demand of sweet products and many times d
 ### REFERENCES
 
 https://www.youtube.com/watch?v=9ObU7MdmMqg
-
+https://www.indiamart.com/proddetail/laddu-making-machine-extruder-type-14530828412.html
+https://www.youtube.com/watch?v=ok3jRkoCmAw
 
 # FUNCTIONAL TREE
 
