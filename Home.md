@@ -46,7 +46,7 @@
 |3|It should make dough balls of required size|
 
 ### PROBLEM DEFINITION
-The laddu making machine should be semi automatic. The machine should be safe and hygienic. It should be as compact as possible and portable.The machine should make 1-2 laddus simultaneously.The dough balls should have a diameter of of about 2.5 cm .The machine should be ready in about 3 mounts and budget is Rs.5000. The machine should have a container to store the laddu dough that is manually provided. It should then make chunks of the laddu dough, then shape it and collect it in a container.
+The laddu making machine should be semi automatic. The machine should be safe and hygienic. It should be as compact as possible and portable.The machine should make 1-2 laddus simultaneously.The dough balls should have a diameter of of about 2.5 cm .The machine should be ready in about 3 mounts and budget is Rs.5000. The machine should have a container to store the laddu dough that is manually provided.Then it should make chunks of the laddu dough, then shape it and collect it in a container.
 
 # GATHERING PERTINENT INFORMATION
 
