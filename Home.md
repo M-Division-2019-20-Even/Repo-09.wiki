@@ -62,6 +62,8 @@ https://cpimg.tistatic.com/04543235/b/4/Automatic-Rasgulla-Making-Machine.jpg
 
 https://tiimg.tistatic.com/fp/1/006/063/laddu-making-machine-370.jpg
 
+https://i.ytimg.com/vi/Byqkt58mmE0/maxresdefault.jpg
+
 ### REFERENCES
 
 https://www.youtube.com/watch?v=9ObU7MdmMqg
