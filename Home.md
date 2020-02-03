@@ -137,6 +137,8 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be user-friendly ||  |
 ||Machine should be as compact as possible| | |
 
+
+
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
 |4|Machine should be semi-automatic|  ||
