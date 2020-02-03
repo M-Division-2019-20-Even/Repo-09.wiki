@@ -136,7 +136,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be hygienic |  ||
 ||Machine should be user friendly||  |
 ||Machine should be as compact as possible| | |
-
+![DESIGN 4](https://drive.google.com/file/d/11Mrh5H8Oc5UzA68uCJzt9anwE7F3Ru3i/view?usp=sharing)
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
 |4|Machine should be semi-automatic|  ||
