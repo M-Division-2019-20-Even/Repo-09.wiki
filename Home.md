@@ -58,7 +58,7 @@ During festivals, there is a rise in the demand for sweet products and many time
 
 ### SOME SIMILAR MACHINES
 
-
+https://cpimg.tistatic.com/04543235/b/4/Automatic-Rasgulla-Making-Machine.jpg
 
 ### REFERENCES
 
