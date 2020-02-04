@@ -90,8 +90,6 @@ https://www.youtube.com/watch?v=k6mXHlazdU8
 
 clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/morph%20chart.png)
 
-### DESIGNS
-
 ### WEIGHTAGE FOR THE OBJECTIVES
 
 |SR.NO|Objectives|Weightage|
@@ -106,11 +104,11 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 |SR.NO|Objectives|Weightage|Desgin 1|Design 2|Desing 3|Design 4|
 |---|----|---|---|---|---|---|
-|1|Machine should be semi-automatic| |||||
-|2|Machine should be portable|   |||||
-|3|Machine should be hygienic |  |||||
-|4|Machine should be user friendly|  |||||
-|5|Machine should be as compact as possible|  |||||
+|1|Machine should be semi-automatic| |||DATUM||
+|2|Machine should be portable|   |||DATUM||
+|3|Machine should be hygienic |  |||DATUM||
+|4|Machine should be user friendly|  |||DATUM||
+|5|Machine should be as compact as possible|  |||DATUM||
 || + score||||||
 || - score||||||
 || Total||||||
