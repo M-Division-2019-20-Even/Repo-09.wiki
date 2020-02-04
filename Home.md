@@ -95,7 +95,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |SR.NO|Objectives|Weightage|
 |---|----|---|
 |1|Machine should be semi-automatic|  6 |
-|2|Machine should be portable|  3 |
+|2|Machine should be portable|  2 |
 |3|Machine should be hygienic | 8 |
 |4|Machine should be user-friendly | 7 |
 |5|Machine should be as compact as possible| 4 |
@@ -104,11 +104,11 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 |SR.NO|Objectives|Weightage|Desgin 1|Design 2|Desing 3|Design 4|
 |---|----|---|---|---|---|---|
-|1|Machine should be semi-automatic| |||DATUM||
-|2|Machine should be portable|   |||DATUM||
-|3|Machine should be hygienic |  |||DATUM||
-|4|Machine should be user friendly|  |||DATUM||
-|5|Machine should be as compact as possible|  |||DATUM||
+|1|Machine should be semi-automatic|6|++|0|DATUM|+|
+|2|Machine should be portable|  2 |0|-|DATUM|-|
+|3|Machine should be hygienic | 8 |0|0|DATUM|0|
+|4|Machine should be user friendly| 7 |+|0|DATUM|0|
+|5|Machine should be as compact as possible| 4 |||DATUM||
 || + score||||||
 || - score||||||
 || Total||||||
