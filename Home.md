@@ -108,46 +108,46 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |2|Machine should be portable|  2 |0|-|DATUM|-|
 |3|Machine should be hygienic | 8 |0|0|DATUM|0|
 |4|Machine should be user friendly| 7 |+|0|DATUM|0|
-|5|Machine should be as compact as possible| 4 |||DATUM||
-|| + score||||||
-|| - score||||||
-|| Total||||||
+|5|Machine should be as compact as possible| 4 |0|+|DATUM|-|
+|| + score||19|0|0|6|
+|| - score||0|-2|0|-6|
+|| Total||19|-2|0|0|
  
 ### JUSTIFICATION
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
-|1|Machine should be semi-automatic|  ||
-||Machine should be portable|   ||
-||Machine should be hygienic |  ||
-||Machine should be user-friendly ||  |
-||Machine should be as compact as possible| | |
+|1|Machine should be semi-automatic| 12 |Dough is easily got from the container|
+||Machine should be portable| 0  |Similar to datum|
+||Machine should be hygienic | 0 |Similar to datum|
+||Machine should be user-friendly |+| more easier to operate than datum |
+||Machine should be as compact as possible|0|Similar to datum |
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
-|2|Machine should be semi-automatic|  ||
-||Machine should be portable|   ||
-||Machine should be hygienic |  ||
-||Machine should be user-friendly ||  |
-||Machine should be as compact as possible| | |
+|2|Machine should be semi-automatic| 0 |Similar to datum|
+||Machine should be portable|  -2 |is very difficult to carry|
+||Machine should be hygienic |  0|Similar to datum|
+||Machine should be user-friendly |0| Similar to datum |
+||Machine should be as compact as possible|+ | is more compact compared to datum|
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
-|3|Machine should be semi-automatic|  ||
-||Machine should be portable|   ||
-||Machine should be hygienic |  ||
-||Machine should be user-friendly ||  |
-||Machine should be as compact as possible| | |
+|3|Machine should be semi-automatic|  |Datum|
+||Machine should be portable|   |Datum|
+||Machine should be hygienic |  |Datum|
+||Machine should be user-friendly || Datum |
+||Machine should be as compact as possible| | Datum|
 
 
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
-|4|Machine should be semi-automatic|  ||
-||Machine should be portable|   ||
-||Machine should be hygienic |  ||
-||Machine should be user-friendly ||  |
-||Machine should be as compact as possible| | |
+|4|Machine should be semi-automatic| 6 |Dough is easily got from the container|
+||Machine should be portable|  -2 |its difficult to move|
+||Machine should be hygienic | 0 |Similar to datum|
+||Machine should be user-friendly |0| Similar to datum |
+||Machine should be as compact as possible|-4 | is very large|
 
 ### SELECTION OF DESIGN
-According to the PUGH chat, design scores the highest and is the best of the 4 designs. Therefore design s selected. 
+According to the PUGH chat, design 1 scores the highest and is the best of the 4 designs. Therefore design 1 is selected. 
