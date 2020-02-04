@@ -123,6 +123,8 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be user-friendly |+| more easier to operate than datum |
 ||Machine should be as compact as possible|0|Similar to datum |
 
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%203.jpeg)
+
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
 |2|Machine should be semi-automatic| 0 |Similar to datum|
@@ -130,6 +132,8 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be hygienic |  0|Similar to datum|
 ||Machine should be user-friendly |0| Similar to datum |
 ||Machine should be as compact as possible|+ | is more compact compared to datum|
+
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%202.jpeg)
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
@@ -139,7 +143,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be user-friendly || Datum |
 ||Machine should be as compact as possible| | Datum|
 
-
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%201.png)
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
@@ -148,6 +152,8 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be hygienic | 0 |Similar to datum|
 ||Machine should be user-friendly |0| Similar to datum |
 ||Machine should be as compact as possible|-4 | is very large|
+
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%204.png)
 
 ### SELECTION OF DESIGN
 According to the PUGH chat, design 1 scores the highest and is the best of the 4 designs. Therefore design 1 is selected. 
