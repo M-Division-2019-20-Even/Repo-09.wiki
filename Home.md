@@ -44,7 +44,7 @@
 |1|It should have a container to store the dough provided manually| 
 |2|It should make the chunks of the dough |
 |3|It should make dough balls of required size|
-
+|4|It should run for appropriate amount of time without malfunctioning|
 ### PROBLEM DEFINITION
 The laddu making machine should be semi-automatic. The machine should be safe and hygienic. It should be as compact as possible and portable. The machine should make 1-2 laddus simultaneously. The dough balls should have a diameter of about 2.5 cm. The machine should be ready in about 3 mounts and the budget is Rs.5000. The machine should have a container to store the laddu dough that is manually provided. Then it should make chunks of the laddu dough, then shape it and collect it in a container.
 
@@ -123,8 +123,6 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be user-friendly |+| more easier to operate than datum |
 ||Machine should be as compact as possible|0|Similar to datum |
 
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%203.jpeg)
-
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
 |2|Machine should be semi-automatic| 0 |Similar to datum|
@@ -132,8 +130,6 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be hygienic |  0|Similar to datum|
 ||Machine should be user-friendly |0| Similar to datum |
 ||Machine should be as compact as possible|+ | is more compact compared to datum|
-
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%202.jpeg)
 
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
@@ -143,8 +139,6 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be user-friendly || Datum |
 ||Machine should be as compact as possible| | Datum|
 
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%201.png)
-
 |DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
 |---|----|---|----|
 |4|Machine should be semi-automatic| 6 |Dough is easily got from the container|
@@ -152,8 +146,6 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be hygienic | 0 |Similar to datum|
 ||Machine should be user-friendly |0| Similar to datum |
 ||Machine should be as compact as possible|-4 | is very large|
-
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%204.png)
 
 ### SELECTION OF DESIGN
 According to the PUGH chat, design 1 scores the highest and is the best of the 4 designs. Therefore design 1 is selected. 
