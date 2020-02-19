@@ -82,8 +82,6 @@ https://www.youtube.com/watch?v=k6mXHlazdU8
 
 # FUNCTIONAL TREE CLUSTERING
 
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/clustr%20functn.png)
-
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/funt%20tre%20-%20Copy.png)
 
 # MORPHOLOGICAL CHART
