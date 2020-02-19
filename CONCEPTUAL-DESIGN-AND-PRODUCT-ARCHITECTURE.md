@@ -40,7 +40,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%203.jpeg)
 
-|Objectives|SCORE GIVEN|JUSTIFICATION|
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |----|---|----|
 |Machine should be semi-automatic| 12 |Dough is easily got from the container|
 |Machine should be portable| 0  |Similar to datum|
@@ -51,33 +51,32 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 #### Design 2
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%202.jpeg)
-|Objectives|SCORE GIVEN|JUSTIFICATION|
 
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |----|---|----|
 |Machine should be semi-automatic| 0 |Similar to datum|
 |Machine should be portable|  -2 |is very difficult to carry|
 |Machine should be hygienic |  0|Similar to datum|
 |Machine should be user-friendly |0| Similar to datum |
 |Machine should be as compact as possible|+ | is more compact compared to datum|
-
 ***
 #### Design 3
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%201.png)
-|Objectives|SCORE GIVEN|JUSTIFICATION|
-|---|----|
-|Machine should be semi-automatic|  |Datum|
-|Machine should be portable|   |Datum|
-|Machine should be hygienic |  |Datum|
-|Machine should be user-friendly || Datum |
-|Machine should be as compact as possible| | Datum|
 
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|---|----|
+|Machine should be semi-automatic| |Datum|
+|Machine should be portable| |Datum|
+|Machine should be hygienic| |Datum|
+|Machine should be user-friendly| |Datum|
+|Machine should be as compact as possible| |Datum|
 ***
 #### Design 4 
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%204.png)
-|Objectives|SCORE GIVEN|JUSTIFICATION|
 
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |----|---|----|
 |Machine should be semi-automatic| 6 |Dough is easily got from the container|
 |Machine should be portable|  -2 | it's difficult to move|
@@ -90,13 +89,14 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/design%205.jpg)
 
-|Objectives|SCORE GIVEN|JUSTIFICATION|
+|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |----|---|----|
 |Machine should be semi-automatic| 6 |Dough is easily got from the container|
 |Machine should be portable|  4 |Since the is not very large, it is easily portable|
 |Machine should be hygienic | 0 | Similar to datum|
 |Machine should be user-friendly |7| easier to operate than datum |
 |Machine should be as compact as possible| 4| More compact than datum|
+
 ***
 ### SELECTION OF DESIGN
 According to the PUGH chat, design 5 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
