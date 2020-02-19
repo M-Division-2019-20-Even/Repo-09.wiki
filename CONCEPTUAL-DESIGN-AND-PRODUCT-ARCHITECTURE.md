@@ -36,46 +36,69 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
  
 ### JUSTIFICATION
 
-|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
-|---|----|---|----|
-|1|Machine should be semi-automatic| 12 |Dough is easily got from the container|
-||Machine should be portable| 0  |Similar to datum|
-||Machine should be hygienic | 0 |Similar to datum|
-||Machine should be user-friendly |+| easier to operate than datum |
-||Machine should be as compact as possible|0|Similar to datum |
+####Design 1
 
-|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
-|---|----|---|----|
-|2|Machine should be semi-automatic| 0 |Similar to datum|
-||Machine should be portable|  -2 |is very difficult to carry|
-||Machine should be hygienic |  0|Similar to datum|
-||Machine should be user-friendly |0| Similar to datum |
-||Machine should be as compact as possible|+ | is more compact compared to datum|
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%203.jpeg)
 
-|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
-|---|----|---|----|
-|3|Machine should be semi-automatic|  |Datum|
-||Machine should be portable|   |Datum|
-||Machine should be hygienic |  |Datum|
-||Machine should be user-friendly || Datum |
-||Machine should be as compact as possible| | Datum|
+|Objectives|SCORE GIVEN|JUSTIFICATION|
+|----|---|----|
+|Machine should be semi-automatic| 12 |Dough is easily got from the container|
+|Machine should be portable| 0  |Similar to datum|
+|Machine should be hygienic | 0 |Similar to datum|
+|Machine should be user-friendly |+| easier to operate than datum |
+|Machine should be as compact as possible|0|Similar to datum |
+***
+####Design 2
 
-|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
-|---|----|---|----|
-|4|Machine should be semi-automatic| 6 |Dough is easily got from the container|
-||Machine should be portable|  -2 |its difficult to move|
-||Machine should be hygienic | 0 |Similar to datum|
-||Machine should be user-friendly |0| Similar to datum |
-||Machine should be as compact as possible|-4 | is very large|
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%202.jpeg)
+|Objectives|SCORE GIVEN|JUSTIFICATION|
 
-|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
-|---|----|---|----|
-|5|Machine should be semi-automatic| 6 |Dough is easily got from the container|
-||Machine should be portable|  4 |Since the is not very large, it is easily portable|
-||Machine should be hygienic | 0 | Similar to datum|
-||Machine should be user-friendly |7| easier to operate than datum |
-||Machine should be as compact as possible| 4| More compact than datum|
+|----|---|----|
+|Machine should be semi-automatic| 0 |Similar to datum|
+|Machine should be portable|  -2 |is very difficult to carry|
+|Machine should be hygienic |  0|Similar to datum|
+|Machine should be user-friendly |0| Similar to datum |
+|Machine should be as compact as possible|+ | is more compact compared to datum|
 
+***
+####Design 3
 
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%201.png)
+|Objectives|SCORE GIVEN|JUSTIFICATION|
+|---|----|
+|Machine should be semi-automatic|  |Datum|
+|Machine should be portable|   |Datum|
+|Machine should be hygienic |  |Datum|
+|Machine should be user-friendly || Datum |
+|Machine should be as compact as possible| | Datum|
+
+***
+####Design 4 
+
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%204.png)
+|Objectives|SCORE GIVEN|JUSTIFICATION|
+
+|----|---|----|
+|Machine should be semi-automatic| 6 |Dough is easily got from the container|
+|Machine should be portable|  -2 | it's difficult to move|
+|Machine should be hygienic | 0 |Similar to datum|
+|Machine should be user-friendly |0| Similar to datum |
+|Machine should be as compact as possible|-4 | is very large|
+
+***
+####Design 5 
+
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/design%205.jpg)
+
+|Objectives|SCORE GIVEN|JUSTIFICATION|
+|----|---|----|
+|Machine should be semi-automatic| 6 |Dough is easily got from the container|
+|Machine should be portable|  4 |Since the is not very large, it is easily portable|
+|Machine should be hygienic | 0 | Similar to datum|
+|Machine should be user-friendly |7| easier to operate than datum |
+|Machine should be as compact as possible| 4| More compact than datum|
+***
 ### SELECTION OF DESIGN
 According to the PUGH chat, design 5 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/design%205.jpg)
+***
