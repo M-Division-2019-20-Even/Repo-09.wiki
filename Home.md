@@ -169,8 +169,8 @@ Flow chart:
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/FLOw%20chart.png)
 
 3-D model : 
-![](github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly2topright.jpg)
-![](github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly2top.jpg)
+![](github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly1topright.jpg)
+![](github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly1top.jpg)
 Circuit : 
 Sub system 1
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/circuit%20diagram.png)
