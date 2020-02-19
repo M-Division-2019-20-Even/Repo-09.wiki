@@ -36,7 +36,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
  
 ### JUSTIFICATION
 
-####Design 1
+#### Design 1
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%203.jpeg)
 
@@ -48,7 +48,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |Machine should be user-friendly |+| easier to operate than datum |
 |Machine should be as compact as possible|0|Similar to datum |
 ***
-####Design 2
+#### Design 2
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%202.jpeg)
 |Objectives|SCORE GIVEN|JUSTIFICATION|
@@ -61,7 +61,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |Machine should be as compact as possible|+ | is more compact compared to datum|
 
 ***
-####Design 3
+#### Design 3
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%201.png)
 |Objectives|SCORE GIVEN|JUSTIFICATION|
@@ -73,7 +73,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |Machine should be as compact as possible| | Datum|
 
 ***
-####Design 4 
+#### Design 4 
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%204.png)
 |Objectives|SCORE GIVEN|JUSTIFICATION|
@@ -86,7 +86,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |Machine should be as compact as possible|-4 | is very large|
 
 ***
-####Design 5 
+#### Design 5 
 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/design%205.jpg)
 
