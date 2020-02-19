@@ -19,13 +19,13 @@ This is the repository of our work done in the making of a Clay/Dough ball makin
 
 # About Us
 
-## Group Members
+## Group Members:busts_in_silhouette:
 
 - [Sushmita](https://github.com/SushmitaHubballi)
 - [Supreet](https://github.com/Supreetsb)
 - [Sakshi](https://github.com/sakshi21092001)
 - [Ajeya](https://github.com/aj-ya)
 
-## Guide
+## Guide:bust_in_silhouette:
 
 - [Ashwin Sir](https://github.com/Ashwinrk1)
