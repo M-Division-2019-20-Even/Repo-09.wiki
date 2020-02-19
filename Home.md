@@ -169,6 +169,8 @@ Flow chart:
 3-D model : 
 
 Circuit : 
+Sub system 1
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/circuit%20diagram.png)
 
 Bill of materials : 
 
