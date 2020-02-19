@@ -1,10 +1,11 @@
 Greetings from Team 9!
 
 This is the repository of our work done in the 'Engineering Exploration' course.
+Feel free to explore
 ***
 # INDEX
 
-[1.PROBLEM DEFINITION](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/PROBLEM--DEFINITION)
+[1. PROBLEM DEFINITION](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/PROBLEM--DEFINITION)
 
 
 [2. GATHERING PERTINENT INFORMATION](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/GATHERING-PERTINENT-INFORMATION)
