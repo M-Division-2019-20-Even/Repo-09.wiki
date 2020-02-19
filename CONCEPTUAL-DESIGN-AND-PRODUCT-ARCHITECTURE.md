@@ -65,7 +65,7 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Design%201.png)
 
 |OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
-|---|----|
+|---|---|----|
 |Machine should be semi-automatic| |Datum|
 |Machine should be portable| |Datum|
 |Machine should be hygienic| |Datum|
