@@ -103,13 +103,13 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 ### PUGH CHART
 
-|SR.NO|Objectives|Weightage|Desgin 1|Design 2|Desing 3|Design 4|
-|---|----|---|---|---|---|---|
-|1|Machine should be semi-automatic|6|++|0|DATUM|+|
-|2|Machine should be portable|  2 |0|-|DATUM|-|
-|3|Machine should be hygienic | 8 |0|0|DATUM|0|
-|4|Machine should be user friendly| 7 |+|0|DATUM|0|
-|5|Machine should be as compact as possible| 4 |0|+|DATUM|-|
+|SR.NO|Objectives|Weightage|Desgin 1|Design 2|Desing 3|Design 4|Design 5|
+|---|----|---|---|---|---|---|--|
+|1|Machine should be semi-automatic|6|++|0|DATUM|+|+|
+|2|Machine should be portable|  2 |0|-|DATUM|-|++|
+|3|Machine should be hygienic | 8 |0|0|DATUM|0|0|
+|4|Machine should be user friendly| 7 |+|0|DATUM|0|+|
+|5|Machine should be as compact as possible| 4 |0|+|DATUM|-|+|
 || + score||19|0|0|6|
 || - score||0|-2|0|-6|
 || Total||19|-2|0|0|
@@ -158,4 +158,4 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 
 ### SELECTION OF DESIGN
-According to the PUGH chat, design 1 scores the highest and is the best of the 4 designs. Therefore design 1 is selected. 
+According to the PUGH chat, design 1 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
