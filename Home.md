@@ -200,7 +200,7 @@ Bill of materials :
 
 |SL.No|Part name|Quantity|Price|
 |--|--|--|--|
-|1||||
-|2||||
+|1|Feed screw|3|-|
+|2|DC motor|3|600|
 |3|Arduino Mega 2650|1|890|
-|4|Acrylic rod|1|-|
+|4|Acrylic rod|3|-|
