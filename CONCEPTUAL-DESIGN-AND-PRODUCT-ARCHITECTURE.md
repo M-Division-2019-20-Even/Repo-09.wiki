@@ -99,6 +99,6 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 ***
 ### SELECTION OF DESIGN
--[x]According to the PUGH chat, design 5 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
+- [x] According to the PUGH chat, design 5 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/design%205.jpg)
 ***
