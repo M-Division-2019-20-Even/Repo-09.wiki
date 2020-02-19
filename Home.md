@@ -173,4 +173,4 @@ Circuit :
 
 Bill of materials : 
 
-|SL.No|
+|SL.No|Part name|Price|Quantity|
