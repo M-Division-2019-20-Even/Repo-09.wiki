@@ -1,7 +1,7 @@
 Greetings from Team 9!
 
-This is the repository of our work done in the 'Engineering Exploration' course.
-Feel free to explore
+This is the repository of our work done in the course: Engineering Exploration.
+
 ***
 # INDEX
 
@@ -31,4 +31,3 @@ Feel free to explore
 ## Guide
 
 [Ashwin Sir](https://github.com/Ashwinrk1)
-
