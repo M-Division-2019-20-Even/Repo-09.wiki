@@ -1,7 +1,6 @@
 ## Greetings from Team 9!
 
-```This is the repository of our work done in the making of a Clay/Dough ball making machine for the course: Engineering Exploration.
-```
+This is the repository of our work done in the making of a Clay/Dough ball making machine for the course: Engineering Exploration.
 
 ***
 # INDEX
