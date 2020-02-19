@@ -148,5 +148,14 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 ||Machine should be user-friendly |0| Similar to datum |
 ||Machine should be as compact as possible|-4 | is very large|
 
+|DESIGN NO|Objectives|SCORE GIVEN|JUSTIFICATION|
+|---|----|---|----|
+|5|Machine should be semi-automatic| 6 |Dough is easily got from the container|
+||Machine should be portable|  4 |Since the is not very large, it is easily portable|
+||Machine should be hygienic | 0 | Similar to datum|
+||Machine should be user-friendly |7| More easier to operate than datum |
+||Machine should be as compact as possible| 4| More compact than datum|
+
+
 ### SELECTION OF DESIGN
 According to the PUGH chat, design 1 scores the highest and is the best of the 4 designs. Therefore design 1 is selected. 
