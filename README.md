@@ -1,4 +1,4 @@
-##Greetings from Team 9!
+## Greetings from Team 9!
 
 This is the repository of our work done in the making of a clay/dough ball making machine for the course: Engineering Exploration.
 
