@@ -1,6 +1,6 @@
-Greetings from Team 9!
+##Greetings from Team 9!
 
-This is the repository of our work done in the course: Engineering Exploration.
+This is the repository of our work done in the making of a clay/dough ball making machine for the course: Engineering Exploration.
 
 ***
 # INDEX
@@ -17,7 +17,7 @@ This is the repository of our work done in the course: Engineering Exploration.
 [4. VIRTUAL IMPLEMENTATION](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/VIRTUAL-IMPLEMENTATION)
 ***
 
-# About us...
+# About Us
 
 ## Group Members
 
