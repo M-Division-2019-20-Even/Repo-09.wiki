@@ -1,4 +1,4 @@
-## ***Greetings from Team 9!***
+## :sparkles:***Greetings from Team 9!***:sparkles:
 
 This is the repository of our work done in the making of a Clay/Dough ball making machine for the course: Engineering Exploration.
 
@@ -28,4 +28,4 @@ This is the repository of our work done in the making of a Clay/Dough ball makin
 
 ## Guide
 
-[Ashwin Sir](https://github.com/Ashwinrk1)
+- [Ashwin Sir](https://github.com/Ashwinrk1)
