@@ -192,7 +192,9 @@ Flow chart:
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly2topright.jpg)
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly2topback.jpg)
 
-Circuit : 
+Circuit :
+
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/circuit2.png) 
 
 Bill of materials : 
 
