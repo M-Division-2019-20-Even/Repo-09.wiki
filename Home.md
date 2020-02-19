@@ -1,6 +1,6 @@
 Greetings from Team 9!
 
-This is a repository of the work done by our group in the 'Engineering Exploration' course.
+This is the repository of our work done in the 'Engineering Exploration' course.
 ***
 # INDEX
 
@@ -25,7 +25,7 @@ This is a repository of the work done by our group in the 'Engineering Explorati
 | 1344 |[Sushmita](https://github.com/SushmitaHubballi)|
 | 1363 |[Supreet](https://github.com/Supreetsb)|
 | 1315 |[Sakshi](https://github.com/sakshi21092001)|
-| 1319 |[Ajeya] (https://github.com/aj-ya|
+| 1319 |[Ajeya] (https://github.com/aj-ya)|
 
 ## Guide
 
