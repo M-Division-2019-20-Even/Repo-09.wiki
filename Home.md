@@ -158,4 +158,18 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 
 
 ### SELECTION OF DESIGN
-According to the PUGH chat, design 1 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
+According to the PUGH chat, design 5 scores the highest and is the best of the 5 designs. Therefore design 5 is selected. 
+
+# VIRTUAL IMPLEMENTATION
+Sub-systems : 1.Storage 
+              2.Shaping
+
+### Subsystem 1:
+
+Flow chart:
+
+3-D model : 
+
+Circuit : 
+
+Bill of materials : 
