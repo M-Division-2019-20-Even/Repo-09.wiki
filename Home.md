@@ -186,7 +186,7 @@ Bill of materials :
 ### Subsystem 2:
 
 Flow chart:
-
+https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/FLOWCHART%20NEW%202%20-%20Copy.pptx
 
 3-D model : 
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Assembly2topright.jpg)
