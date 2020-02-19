@@ -166,6 +166,8 @@ Sub-systems : 1.Storage
 
 Flow chart:
 
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/FLOw%20chart.png)
+
 3-D model : 
 
 Circuit : 
