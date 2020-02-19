@@ -110,9 +110,9 @@ clustr functn.png![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/mas
 |3|Machine should be hygienic | 8 |0|0|DATUM|0|0|
 |4|Machine should be user friendly| 7 |+|0|DATUM|0|+|
 |5|Machine should be as compact as possible| 4 |0|+|DATUM|-|+|
-|| + score||19|0|0|6|
-|| - score||0|-2|0|-6|
-|| Total||19|-2|0|0|
+|| + score||19|0|0|6|21|
+|| - score||0|-2|0|-6|0|
+|| Total||19|-2|0|0|21|
  
 ### JUSTIFICATION
 
