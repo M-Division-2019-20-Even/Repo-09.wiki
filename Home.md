@@ -1,4 +1,4 @@
-## **Greetings from _Team 9_!**
+## ***Greetings from Team 9!***
 
 This is the repository of our work done in the making of a Clay/Dough ball making machine for the course: Engineering Exploration.
 
@@ -21,10 +21,10 @@ This is the repository of our work done in the making of a Clay/Dough ball makin
 
 ## Group Members
 
--[Sushmita](https://github.com/SushmitaHubballi)
--[Supreet](https://github.com/Supreetsb)
--[Sakshi](https://github.com/sakshi21092001)
--[Ajeya](https://github.com/aj-ya)
+- [Sushmita](https://github.com/SushmitaHubballi)
+- [Supreet](https://github.com/Supreetsb)
+- [Sakshi](https://github.com/sakshi21092001)
+- [Ajeya](https://github.com/aj-ya)
 
 ## Guide
 
