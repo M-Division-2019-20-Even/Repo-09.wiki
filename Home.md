@@ -172,3 +172,5 @@ Flow chart:
 Circuit : 
 
 Bill of materials : 
+
+|SL.No|
