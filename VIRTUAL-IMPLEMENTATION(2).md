@@ -9,7 +9,7 @@
 |5|Feed screw|4|-|
 
 ## FLOW CHART
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/XYZ.jpeg)
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/final%20flow%20chart.png)
 
 ## CIRCUIT DIAGRAM
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/circuit%20assembly.png)
