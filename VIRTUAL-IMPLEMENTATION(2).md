@@ -12,4 +12,4 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/final%20flow%20chart.png)
 
 ## CIRCUIT DIAGRAM
-![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/circuit%20assembly.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/final2%20circuit%20diagram.png)
