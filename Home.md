@@ -17,6 +17,8 @@ This is the repository of our work done in the making of a Clay/Dough ball makin
 [4. VIRTUAL IMPLEMENTATION](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/VIRTUAL-IMPLEMENTATION)
 
 [5. VIRTUAL-IMPLEMENTATION(2)](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/VIRTUAL-IMPLEMENTATION(2))
+
+[6. CODE](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/CODE)
 ***
 
 # About Us
