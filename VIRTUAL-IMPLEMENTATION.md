@@ -3,7 +3,7 @@
 Sub-systems : 1.Storage 
               2.Shaping
 
-### Subsystem 1: ### STORAGE
+### Subsystem 1:  STORAGE
 
 Flow chart:
 
@@ -24,7 +24,7 @@ Bill of materials :
 |3|Arduino Mega 2650|1|890|
 |4|Acrylic rod|1|-|
 
-### Subsystem 2: ### SHAPING
+### Subsystem 2:  SHAPING
 
 Flow chart:
 ![](https://github.com/M-Division-2019-20-Even/Repo-09/blob/master/Subsystem2-flowchart.png)
