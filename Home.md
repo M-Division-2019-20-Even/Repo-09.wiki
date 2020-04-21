@@ -19,6 +19,8 @@ This is the repository of our work done in the making of a Clay/Dough ball makin
 [5. VIRTUAL-IMPLEMENTATION(2)](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/VIRTUAL-IMPLEMENTATION(2))
 
 [6. CODE](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/CODE)
+
+[7. MOTOR SIZING BATTERY SIZING](https://github.com/M-Division-2019-20-Even/Repo-09/wiki/MOTOR-SIZING-AND-BATTERY-SIZING)
 ***
 
 # About Us
