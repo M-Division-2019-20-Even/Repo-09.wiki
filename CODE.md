@@ -4,10 +4,10 @@ void setup() {
   // put your setup code here, to run once:
 Serial.begin(96000);
  pinMode(flip,INPUT);
-  pinMode(7,INPUT);
-  pinMode(8,INPUT);
-  pinMode(9,INPUT);
-  pinMode(10,INPUT);
+  pinMode(7,OUTPUT);
+  pinMode(8,OUTPUT);
+  pinMode(9,OUTPUT);
+  pinMode(10,OUTPUT);
 val = digitalRead(flip); 
 }
 
@@ -35,3 +35,4 @@ int count=0;
  digitalWrite(9,LOW);
   digitalWrite(10,LOW);
   delay(1000);
+}
