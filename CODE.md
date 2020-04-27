@@ -36,5 +36,5 @@ int count=0;
   digitalWrite(10,LOW);
   delay(1000);
 }
-# circute simulation
+# Thinkercad simulation
 https://www.tinkercad.com/things/aEeXUUMIROt-magnificent-waasa/editel
