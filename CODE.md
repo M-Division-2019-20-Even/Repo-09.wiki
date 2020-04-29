@@ -37,7 +37,7 @@ int count=0;
   delay(1000);
 }
 
-![](course project.txt)
+
 
 # Thinkercad simulation
 https://www.tinkercad.com/things/aEeXUUMIROt-magnificent-waasa/editel
