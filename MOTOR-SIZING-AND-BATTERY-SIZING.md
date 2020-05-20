@@ -8,8 +8,8 @@ Mass     = 7.85*157.1 g
          = 1.2333 kg
 Torque   = (1.2333*5*10)/100
          = 0.6165 Nm
-DC motor = 200 rpm
-Battery  = 12.91362 W
+DC motor = 150 rpm
+Battery  = 9.68 W
 
 SUBSYSTEM 2 :
 
@@ -21,8 +21,8 @@ Mass     = 7.85*75.3982
          = 0.5919 kg
 Torque   = (2*6*0.5919)/100
          = 0.0710 Nm
-DC motor = 150 rpm
-Battery  = 11.152 W
+DC motor = 1000 rpm
+Battery  = 7.44 W
 
 
 
