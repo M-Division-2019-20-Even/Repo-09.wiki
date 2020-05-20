@@ -23,11 +23,3 @@ Torque   = (2*6*0.5919)/100
          = 0.0710 Nm
 DC motor = 1000 rpm
 Battery  = 7.44 W
-
-
-
- 
-
-
-
-
